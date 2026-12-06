@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Zakeer 👋
 
-<!--
-**zakeerhuss/zakeerhuss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of **Data Analysis**, **Data Engineering**, and **Supply Chain**, with a strong interest in **reverse engineering applications** and building practical support tools that solve real-world bottlenecks. Outside of tech, I'm a proud father.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ What I Focus On
+- **Data & Supply Chain:** Building automated data pipelines, operational dashboards, and root-cause analysis workflows.
+- **Reverse Engineering:** Analyzing how applications work under the hood to understand architectures and build better utilities.
+- **Support & Utility Tools:** Creating lightweight, practical software that removes manual friction.
+
+### 💻 Core Stack
+- **Languages & Data:** Python, SQL, Pandas, PySpark
+- **Visualization & BI:** Tableau, Excel / Google Sheets
+- **Automation & Web:** Google Apps Script, HTML/CSS/JS, Git
+---
+
+📫 **Connect with me:** Try me here on GitHub
