@@ -21,5 +21,3 @@ I turn messy, real-world operational bottlenecks into **zero-cost, clone-and-use
 
 ---
 
-### 📊 GitHub Activity
-![zakeerhuss's GitHub stats](https://github-readme-stats.vercel.app/api?username=zakeerhuss&show_icons=true&theme=tokyonight&hide_border=true)
