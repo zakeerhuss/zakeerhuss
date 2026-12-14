@@ -2,7 +2,7 @@
 
 **Supply Chain & Logistics Operations | Data & Analytics Engineer**
 
-I bridge real-world logistics operations with practical data engineering—building automated SQL/Python pipelines, operational intelligence workflows, and zero-cost open-source utilities.
+I bridge real-world logistics operations with practical data engineering-building automated SQL/Python pipelines, operational intelligence workflows, and zero-cost open-source utilities.
 
 ---
 
