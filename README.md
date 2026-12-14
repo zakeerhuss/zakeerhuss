@@ -1,23 +1,37 @@
-# Hi, I'm Zakeer (`zakeerhuss`) 👋
+# Hi, I'm Zakeer Hussain (zakeerhuss) 👋
 
-**Supply Chain & Logistics Ops · Data Analysis · Data Engineering · Reverse Engineering**
+**Supply Chain & Logistics Operations | Aspiring Data & Analytics Engineer**
 
-I turn messy, real-world operational bottlenecks into **zero-cost, clone-and-use open-source utilities**, automated data pipelines, and offline-first web tools. Everything here is built to be practical-no paid cloud lock-in, no bloated setups.
-
----
-
-### 🛠️ Core Stack & Focus
-* **Data Analysis & BI:** `Python` · `Pandas` · `SQL` · `Tableau`
-* **Data Engineering:** `PySpark` · `DuckDB` · `SQLite` · `Automated ETL`
-* **Automation & Reverse Engineering:** `Google Apps Script` · `Network / API Analysis` · `Playwright` · `Requests`
-* **Zero-Cost Field Utilities:** `HTML5` · `Vanilla JS` · `Offline-First PWAs` · `GitHub Pages`
+I bridge real-world logistics operations with practical data engineering-building automated SQL/Python pipelines, operational intelligence workflows, and zero-cost open-source utilities.
 
 ---
 
-### 💡 How I Build
-* **Zero-Cost First:** Local-first architectures, browser-based tools, and free automation over expensive subscriptions.
-* **Messy Data Over Clean Toys:** Built for real-world duplicates, null timestamps, and broken ERP exports.
-* **Clone & Run:** Every repository includes clear setup instructions so anyone can run it locally in minutes.
+### 🛠️ Tech Stack
+
+* **Languages & Querying:** SQL, Python, PySpark
+* **Data Engines & Warehouses:** DuckDB, Google BigQuery
+* **BI & Reporting:** Tableau, Excel, Google Sheets
+* **Tools & Workflow:** Git, GitHub, VS Code, Jupyter Notebook
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+
+| [**Dynamic Data Generator**](https://zakeerhuss.github.io/dynamic-data-generator/) | Browser-based, client-side synthetic CSV generator with custom column headers, pattern builders, null percentage controls, and live previews. | HTML, CSS, JavaScript |
+| [**Hub-to-Hub Transit SLA Analyzer**](https://github.com/zakeerhuss/hub-transit-sla-analyzer) | End-to-end local SQL pipeline that deduplicates raw shipment logs, isolates dirty rows via a quarantine pattern, evaluates lane-specific SLAs, and computes P95 transit latency. | DuckDB, SQL |
+| [**PrintDrop**](https://github.com/zakeerhuss) | Zero-cloud, open-source self-service print shop portal featuring QR uploads, Cloudflare Tunnels, direct UPI deep links, and automated multi-printer routing. | Python, Cloudflare Tunnels |
+
+---
+
+### 📈 Currently Focused On
+* Building end-to-end data engineering projects using **DuckDB**, **Python**, **PySpark**, and **BigQuery**
+* Designing automated MIS and root-cause analysis (RCA) workflows for supply chain networks
+* Writing clean, modular, and reproducible SQL & Python from scratch
+
+---
+
+### 📫 Connect With Me
+* **GitHub:** [@zakeerhuss](https://github.com/zakeerhuss)
