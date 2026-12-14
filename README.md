@@ -1,6 +1,6 @@
 # Hi, I'm Zakeer Hussain (zakeerhuss) 👋
 
-**Supply Chain & Logistics Operations | Aspiring Data & Analytics Engineer**
+**Supply Chain & Logistics Operations | Data & Analytics Engineer**
 
 I bridge real-world logistics operations with practical data engineering-building automated SQL/Python pipelines, operational intelligence workflows, and zero-cost open-source utilities.
 
