@@ -2,7 +2,7 @@
 
 **Supply Chain & Logistics Ops · Data Analysis · Data Engineering · Reverse Engineering**
 
-I turn messy, real-world operational bottlenecks into **zero-cost, clone-and-use open-source utilities**, automated data pipelines, and offline-first web tools. Everything here is built to be practical—no paid cloud lock-in, no bloated setups.
+I turn messy, real-world operational bottlenecks into **zero-cost, clone-and-use open-source utilities**, automated data pipelines, and offline-first web tools. Everything here is built to be practical-no paid cloud lock-in, no bloated setups.
 
 ---
 
